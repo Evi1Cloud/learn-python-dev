@@ -60,7 +60,7 @@ def _fields_filled(client_name: str, time: str) -> bool:
 
 
 def _is_working_hours(time: str) -> bool:
-git reset --soft HEAD~1    try:
+    try:
         hours_str, minutes_str = time.split(":")
         hours = int(hours_str)
         minutes = int(minutes_str)
